@@ -1,0 +1,32 @@
+{
+  "python": {
+    "beginner": ["Variables", "Loops", "Functions"],
+    "intermediate": ["OOP", "File Handling", "Modules"],
+    "advanced": ["Decorators", "Multithreading", "APIs"]
+  },
+  "physics": {
+    "beginner": ["Motion", "Force", "Energy"],
+    "intermediate": ["Waves", "Thermodynamics"],
+    "advanced": ["Quantum Physics", "Relativity"]
+  },
+  "math": {
+    "beginner": ["Arithmetic", "Fractions", "Percentages"],
+    "intermediate": ["Algebra", "Geometry", "Trigonometry"],
+    "advanced": ["Calculus", "Linear Algebra", "Probability"]
+  },
+  "chemistry": {
+    "beginner": ["Atoms", "Periodic Table", "Chemical Bonds"],
+    "intermediate": ["Stoichiometry", "Solutions", "Acids & Bases"],
+    "advanced": ["Organic Chemistry", "Thermochemistry", "Chemical Kinetics"]
+  },
+  "c": {
+    "beginner": ["C Syntax", "Data Types", "Control Flow"],
+    "intermediate": ["Pointers", "Functions", "Structures"],
+    "advanced": ["Memory Management", "File I/O", "Concurrency"]
+  },
+  "java": {
+    "beginner": ["Java Syntax", "OOP Basics", "Collections"],
+    "intermediate": ["Exceptions", "Streams", "Multithreading"],
+    "advanced": ["JVM Internals", "Design Patterns", "Network Programming"]
+  }
+}
